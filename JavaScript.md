@@ -2,7 +2,7 @@
 
 **E-commerce básico** (Clases 01 a 04, con Mercado Pago) y el **proyecto con stack PERN** de Daniel Guerrero (PostgreSQL, Express, React, Node).
 
-**Estado:** ⏳ En curso — faltan las Partes 5, 6 y 7 del proyecto PERN · [milestone](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/milestone/2)
+**Estado:** ⏳ En curso — faltan las Partes 6 y 7 del proyecto PERN · [milestone](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/milestone/2)
 
 ## Carpetas
 
@@ -16,6 +16,7 @@ Todo está en [`JavaScript/`](https://github.com/HotCode2025/Codigo-Critico-Cuar
 - [Clase 06 - Proyecto con stack PERN por Daniel Guerrero - Parte 2](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%2006%20-%20Proyecto%20con%20stack%20PERN%20por%20Daniel%20Guerrero%20-%20Parte%202)
 - [Clase 07 - Proyecto con stack PERN por Daniel Guerrero - Parte 3](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%2007%20-%20Proyecto%20con%20stack%20PERN%20por%20Daniel%20Guerrero%20-%20Parte%203)
 - [Clase 08 - Proyecto con stack PERN por Daniel Guerrero - Parte 4](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%2008%20-%20Proyecto%20con%20stack%20PERN%20por%20Daniel%20Guerrero%20-%20Parte%204)
+- [Clase 08-A - Proyecto con stack PERN por Daniel Guerrero - Parte 5](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%2008-A%20-%20Proyecto%20con%20stack%20PERN%20por%20Daniel%20Guerrero%20-%20Parte%205)
 - [Clase 9-B Proyecto bomba](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%209-B%20Proyecto%20bomba)
 
 ## Issues
@@ -30,7 +31,7 @@ Todo está en [`JavaScript/`](https://github.com/HotCode2025/Codigo-Critico-Cuar
 | [#71](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/71) | Clase 06 - Proyecto con stack PERN por Daniel Guerrero -> Parte 2 | ✅ Cerrado | @joelgonzalez7 |
 | [#84](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/84) | Clase 07 - A Proyecto con stack pern por Daniel Guerrero -> Parte 3 | ✅ Cerrado | @joelgonzalez7 |
 | [#85](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/85) | Clase 07 - B Proyecto con stack pern por Daniel Guerrero -> Parte 4 | ✅ Cerrado | @joelgonzalez7 |
-| [#152](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/152) | Clase 8-A Proyecto con stack PERN por Daniel Guerrero -> Parte 5 | ⏳ Pendiente | @joelgonzalez7 |
+| [#152](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/152) | Clase 8-A Proyecto con stack PERN por Daniel Guerrero -> Parte 5 | ✅ Cerrado | @joelgonzalez7 |
 | [#153](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/153) | Clase 8-B Proyecto con stack PERN por Daniel Guerrero -> Parte 6 | ⏳ Pendiente | @joelgonzalez7 |
 | [#177](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/177) | Clase 9-A Proyecto con stack pern por Daniel Guerrero -> Parte 7 | ⏳ Pendiente | @joelgonzalez7 |
 | [#178](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/178) | Clase 9-B Proyecto bomba | ✅ Cerrado | @ArielMazara, @DaniDolhartz |
