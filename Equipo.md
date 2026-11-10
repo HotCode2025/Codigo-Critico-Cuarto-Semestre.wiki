@@ -15,29 +15,17 @@ En el repositorio participamos cuatro integrantes: **Ariel Mazara**, **Agustina 
 
 ### Ariel Mazara y Agustina Zuniga — trabajo en conjunto
 
-Ariel y Agustina resolvieron **juntos** las clases de Python, Java, Node, Juego AVATAR, Quiz y el E-commerce de JavaScript. Las resolvían en conjunto y las subían a GitHub desde la cuenta de Ariel; por eso casi todos los commits y PRs figuran a su nombre, aunque el trabajo es de los dos.
+Ariel y Agustina resolvieron **juntos** las clases de Python, Java, Node, Juego AVATAR, Quiz y el E-commerce de JavaScript.
 
 #### Ariel Mazara — [ArielMazara](https://github.com/ArielMazara) · líder del equipo
 
 - Organizó el repositorio: creó 73 de los 78 issues, los 6 milestones y el Project, y escribió el README con las reglas de trabajo.
-- Participó en 69 issues, de todas las áreas.
-- Abrió 106 Pull Requests y se encargó de revisar y mergear las entregas del equipo.
+- Se encargó de revisar y mergear las entregas del equipo.
 - Hizo el cierre del semestre: milestones, releases y esta wiki.
 
 #### Agustina Zuniga — [AgustinaZu](https://github.com/AgustinaZu)
 
-- Trabajó con Ariel en todas las clases. Figura asignada en **47 issues**:
-
-  | Área | Issues |
-  | :--- | :---: |
-  | Node | 12 |
-  | Java | 11 |
-  | Python | 10 |
-  | Quiz | 7 |
-  | Juego AVATAR | 5 |
-  | JavaScript | 2 |
-
-- Algunas de sus clases se subieron por las ramas `agustinajava`, `agustinanode` y `projectagustinajava`.
+- Trabajó junto con Ariel en todas las clases de Python, Java, Node, Juego AVATAR, Quiz y el E-commerce de JavaScript.
 - Revisó, aprobó y mergeó el PR [#197](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/pull/197) (Java, Clase 12 — Proyecto ToDo).
 
 ### Joel Gonzalez — [joelgonzalez7](https://github.com/joelgonzalez7)
@@ -56,11 +44,10 @@ Ariel y Agustina resolvieron **juntos** las clases de Python, Java, Node, Juego 
 
 ## Resumen
 
-| Integrante | Issues asignados | PRs mergeados | Áreas |
-| :--- | :---: | :---: | :--- |
-| Ariel Mazara | 69 | 106 | Todas (junto con Agustina) |
-| Agustina Zuniga | 47 | — (subidos con Ariel) | Node, Java, Python, Quiz, Avatar, JavaScript |
-| Joel Gonzalez | 13 | 7 | JavaScript (PERN), Python, Java, Quiz |
-| Daniel Silva | 2 | 1 | Python, JavaScript (Proyecto Bomba) |
+| Integrante | Áreas |
+| :--- | :--- |
+| Ariel Mazara y Agustina Zuniga | Python, Java, Node, Juego AVATAR, Quiz y E-commerce (JavaScript) |
+| Joel Gonzalez | Proyecto PERN (JavaScript), Python, Java y Quiz |
+| Daniel Silva | Python y Proyecto Bomba (JavaScript) |
 
 *Datos tomados de los issues y Pull Requests del repositorio al cierre, el 10/11/2026.*
