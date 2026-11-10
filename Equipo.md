@@ -1,6 +1,6 @@
 # Equipo y forma de trabajo
 
-En el repositorio participamos cuatro integrantes: **Ariel**, **Agustina**, **Joel** y **Daniel**. En esta página se cuenta cómo nos organizamos y qué hizo cada uno durante el Cuarto Semestre 2026.
+En el repositorio participamos cuatro integrantes: **Ariel Mazara**, **Agustina Zuniga**, **Joel Gonzalez** y **Daniel Silva**. En esta página se cuenta cómo nos organizamos y qué hizo cada uno durante el Cuarto Semestre 2026.
 
 ## Cómo trabajamos
 
@@ -13,16 +13,20 @@ En el repositorio participamos cuatro integrantes: **Ariel**, **Agustina**, **Jo
 
 ## Participación de cada integrante
 
-### Ariel Mazara — [ArielMazara](https://github.com/ArielMazara) · líder del equipo
+### Ariel Mazara y Agustina Zuniga — trabajo en conjunto
+
+Ariel y Agustina resolvieron **juntos** las clases de Python, Java, Node, Juego AVATAR, Quiz y el E-commerce de JavaScript. Las resolvían en conjunto y las subían a GitHub desde la cuenta de Ariel; por eso casi todos los commits y PRs figuran a su nombre, aunque el trabajo es de los dos.
+
+#### Ariel Mazara — [ArielMazara](https://github.com/ArielMazara) · líder del equipo
 
 - Organizó el repositorio: creó 73 de los 78 issues, los 6 milestones y el Project, y escribió el README con las reglas de trabajo.
 - Participó en 69 issues, de todas las áreas.
 - Abrió 106 Pull Requests y se encargó de revisar y mergear las entregas del equipo.
 - Hizo el cierre del semestre: milestones, releases y esta wiki.
 
-### Agustina — [AgustinaZu](https://github.com/AgustinaZu)
+#### Agustina Zuniga — [AgustinaZu](https://github.com/AgustinaZu)
 
-- Fue co-responsable de **47 issues**, casi siempre junto con Ariel:
+- Trabajó con Ariel en todas las clases. Figura asignada en **47 issues**:
 
   | Área | Issues |
   | :--- | :---: |
@@ -33,17 +37,17 @@ En el repositorio participamos cuatro integrantes: **Ariel**, **Agustina**, **Jo
   | Juego AVATAR | 5 |
   | JavaScript | 2 |
 
-- Sus clases se integraron por las ramas `agustinajava`, `agustinanode` y `projectagustinajava`.
+- Algunas de sus clases se subieron por las ramas `agustinajava`, `agustinanode` y `projectagustinajava`.
 - Revisó, aprobó y mergeó el PR [#197](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/pull/197) (Java, Clase 12 — Proyecto ToDo).
 
-### Joel — [joelgonzalez7](https://github.com/joelgonzalez7)
+### Joel Gonzalez — [joelgonzalez7](https://github.com/joelgonzalez7)
 
 - Desarrolló el **proyecto con stack PERN** completo, de la Parte 1 a la 7 (issues [#52](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/52), [#71](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/71), [#84](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/84), [#85](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/85), [#152](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/152), [#153](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/153) y [#177](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/177)). Abarca backend con Express y PostgreSQL, autenticación con JWT y bcrypt, y frontend con React, Vite y Tailwind.
 - Resolvió Python Clase 04, *Profundizando en String* ([#39](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/39)).
 - Participó en Java Clase 05 ([#48](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/48)) y en los Quiz 1, 2, 4 y 7.
 - En total: 13 issues, 7 Pull Requests mergeados en `main` y 5 issues creados por él.
 
-### Daniel — [DaniDolhartz](https://github.com/DaniDolhartz)
+### Daniel Silva — [DaniDolhartz](https://github.com/DaniDolhartz)
 
 - Participó en Python Clase 05, *Python en Entorno Profesional — Parte 4* ([#53](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/53)).
 - Trabajó en el **Proyecto Bomba** ([#178](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/issues/178)) y subió el documento `SCRUM.md` con la organización del sprint (PR [#181](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/pull/181)).
@@ -54,9 +58,9 @@ En el repositorio participamos cuatro integrantes: **Ariel**, **Agustina**, **Jo
 
 | Integrante | Issues asignados | PRs mergeados | Áreas |
 | :--- | :---: | :---: | :--- |
-| Ariel | 69 | 106 | Todas |
-| Agustina | 47 | — | Node, Java, Python, Quiz, Avatar, JavaScript |
-| Joel | 13 | 7 | JavaScript (PERN), Python, Java, Quiz |
-| Daniel | 2 | 1 | Python, JavaScript (Proyecto Bomba) |
+| Ariel Mazara | 69 | 106 | Todas (junto con Agustina) |
+| Agustina Zuniga | 47 | — (subidos con Ariel) | Node, Java, Python, Quiz, Avatar, JavaScript |
+| Joel Gonzalez | 13 | 7 | JavaScript (PERN), Python, Java, Quiz |
+| Daniel Silva | 2 | 1 | Python, JavaScript (Proyecto Bomba) |
 
 *Datos tomados de los issues y Pull Requests del repositorio al cierre, el 10/11/2026.*
