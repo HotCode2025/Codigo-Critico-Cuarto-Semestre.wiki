@@ -8,7 +8,7 @@ Wiki del repositorio del equipo **Código Crítico** (Tecnicatura). Acá está e
 | :--- | :---: | :--- |
 | [Python](Python) | 16/16 issues | [`v1.0-python`](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/releases/tag/v1.0-python) |
 | [Java](Java) | 15/15 issues | [`v1.0-java`](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/releases/tag/v1.0-java) |
-| [JavaScript](JavaScript) | 10/12 issues | ⏳ pendiente |
+| [JavaScript](JavaScript) | 12/12 issues | ⏳ pendiente |
 | [Node.js](Node) | 13/13 issues | [`v1.0-node`](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/releases/tag/v1.0-node) |
 | [Juego AVATAR](Juego-Avatar) | 11/11 issues | [`v1.0-juego-avatar`](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/releases/tag/v1.0-juego-avatar) |
 | [Quiz](Quiz) | 11/11 issues | [`v1.0-quiz`](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/releases/tag/v1.0-quiz) |
