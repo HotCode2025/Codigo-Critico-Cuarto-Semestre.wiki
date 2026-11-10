@@ -2,7 +2,7 @@
 
 **E-commerce básico** (Clases 01 a 04, con Mercado Pago) y el **proyecto con stack PERN** de Daniel Guerrero (PostgreSQL, Express, React, Node).
 
-**Estado:** ✅ Proyecto PERN completo (Partes 1 a 7) — falta cerrar el milestone y publicar la release · [milestone](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/milestone/2)
+**Estado:** ✅ Entregado — release [`v1.0-javascript`](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/releases/tag/v1.0-javascript) · [milestone](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/milestone/2?closed=1)
 
 ## Carpetas
 
