@@ -19,8 +19,6 @@ Todo está en [`JavaScript/`](https://github.com/HotCode2025/Codigo-Critico-Cuar
 - [Clase 08-A - Proyecto con stack PERN por Daniel Guerrero - Parte 5](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%2008-A%20-%20Proyecto%20con%20stack%20PERN%20por%20Daniel%20Guerrero%20-%20Parte%205)
 - [Clase 08-B - Proyecto con stack PERN por Daniel Guerrero - Parte 6](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%2008-B%20-%20Proyecto%20con%20stack%20PERN%20por%20Daniel%20Guerrero%20-%20Parte%206)
 - [Clase 08-B - Proyecto con stack PERN por Daniel Guerrero - Parte 7](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%2008-B%20-%20Proyecto%20con%20stack%20PERN%20por%20Daniel%20Guerrero%20-%20Parte%207)
-- [Clase 08-B - Proyecto con stack PERN por Daniel Guerrero - Parte 6](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%2008-B%20-%20Proyecto%20con%20stack%20PERN%20por%20Daniel%20Guerrero%20-%20Parte%206)
-- [Clase 08-B - Proyecto con stack PERN por Daniel Guerrero - Parte 7](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%2008-B%20-%20Proyecto%20con%20stack%20PERN%20por%20Daniel%20Guerrero%20-%20Parte%207)
 - [Clase 9-B Proyecto bomba](https://github.com/HotCode2025/Codigo-Critico-Cuarto-Semestre/tree/main/JavaScript/Clase%209-B%20Proyecto%20bomba)
 
 ## Issues
